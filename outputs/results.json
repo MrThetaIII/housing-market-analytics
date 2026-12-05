@@ -1,0 +1,301 @@
+{
+  "as_of": "2026-10-31",
+  "start": "2000-03-31",
+  "n_metros_file": 894,
+  "n_months": 320,
+  "missing_share_2000": 0.5184357541899441,
+  "missing_share_latest": 0.0,
+  "market": {
+    "us_value": 364288.44989536545,
+    "us_yoy": 0.010807034163668128,
+    "us_since_2000": 1.97467633979227,
+    "us_since_2019": 0.4806314407067822,
+    "us_peak_yoy": 0.18364515203164333,
+    "us_peak_yoy_date": "2021-08-31",
+    "us_trough_yoy": -0.0998765492158048,
+    "us_trough_yoy_date": "2009-03-31",
+    "us_gfc_fall": -0.24190164590543828,
+    "n_metros": 100,
+    "n_falling": 28,
+    "top_yoy": {
+      "metro": "Syracuse, NY",
+      "yoy": 0.06482016874734087
+    },
+    "bottom_yoy": {
+      "metro": "Austin, TX",
+      "yoy": -0.04085609823909819
+    },
+    "boom_since_corr": -0.6263186318631863,
+    "boom_since_p": 3.1884539821925984e-12,
+    "n_below_2022_peak": 32,
+    "median_boom": 0.3832115459874481,
+    "dearest": {
+      "metro": "San Jose, CA",
+      "value": 1529478.5820444536
+    },
+    "cheapest": {
+      "metro": "McAllen, TX",
+      "value": 187882.50970453836
+    },
+    "ptr_median": 17.207408942735775,
+    "ptr_max": {
+      "metro": "San Jose, CA",
+      "price_to_rent": 33.44087262331348
+    },
+    "ptr_min": {
+      "metro": "Jackson, MS",
+      "price_to_rent": 12.080340508051334
+    },
+    "us_rent": 1913.2933578962177,
+    "us_rent_yoy": 0.029096125402588102,
+    "n_states_falling": 12
+  },
+  "forecast": {
+    "best_model": "Damped-trend smoothing (ETS)",
+    "n_series": 101,
+    "n_origins": 28,
+    "n_forecasts": 2827,
+    "mape_12": {
+      "Damped-trend smoothing (ETS)": 0.0373934411314177,
+      "Half of last year's growth": 0.04239050501053696,
+      "Last year's growth continues": 0.04169045918145033,
+      "No change": 0.06076569915940191
+    },
+    "mape_by_h_best": {
+      "3": 0.0077257624163446685,
+      "6": 0.019181269331818036,
+      "12": 0.0373934411314177
+    },
+    "best_vs_nochange": 0.3846291304354713,
+    "best_vs_trend": 0.10306957837357034,
+    "era_best": {
+      "2012 to 2019: steady years": 0.025684279186549166,
+      "2020 to 2022: boom and turn": 0.07812892258153799,
+      "2023 onward": 0.02786306948486622
+    },
+    "era_nochange": {
+      "2012 to 2019: steady years": 0.05517280874563486,
+      "2020 to 2022: boom and turn": 0.10517178478042748,
+      "2023 onward": 0.03126475878298652
+    },
+    "era_trend": {
+      "2012 to 2019: steady years": 0.03016919326162265,
+      "2020 to 2022: boom and turn": 0.0785775030587833,
+      "2023 onward": 0.03550777910035778
+    },
+    "us_now": 364288.44989536545,
+    "us_forecast": 364803.4463045159,
+    "us_growth": 0.0014137050167204457,
+    "us_lo": -0.04016332797709232,
+    "us_hi": 0.06517405518900499,
+    "interval_80_log": [
+      -0.04240484898061772,
+      0.06172551123359098
+    ],
+    "interval_in_sample_coverage": 0.799787760877255,
+    "n_metros_up": 64,
+    "n_metros_down": 36,
+    "top_growth": {
+      "region": "Boise City, ID",
+      "growth": 0.04452936891483428
+    },
+    "bottom_growth": {
+      "region": "Durham, NC",
+      "growth": -0.03569708085296719
+    },
+    "worst_miss": {
+      "origin": "2022-06-30",
+      "model": "Damped-trend smoothing (ETS)",
+      "ape": 0.16885176130732996
+    }
+  },
+  "market_anomalies": {
+    "n_metro_months": 30503,
+    "n_flags": 1100,
+    "flag_rate": 0.03606202668589975,
+    "n_metros_ever": 42,
+    "now_flagged": [],
+    "most_flagged": [
+      {
+        "metro": "Cape Coral, FL",
+        "months": 81
+      },
+      {
+        "metro": "Las Vegas, NV",
+        "months": 73
+      },
+      {
+        "metro": "Boise City, ID",
+        "months": 72
+      },
+      {
+        "metro": "Modesto, CA",
+        "months": 69
+      },
+      {
+        "metro": "Stockton, CA",
+        "months": 68
+      }
+    ],
+    "peak_spread_date": "2022-04-30",
+    "peak_spread": 0.07365557100382558,
+    "spread_now": 0.02316324355984691,
+    "median_now": 0.010348162037839503,
+    "peak_flag_month": "2013-07-31",
+    "peak_flag_count": 13
+  },
+  "ames": {
+    "n_sales": 2930,
+    "years": [
+      2006,
+      2010
+    ],
+    "median_price": 160000.0,
+    "median_area": 1442.0,
+    "sale_condition": {
+      "Normal": 2413,
+      "Partial": 245,
+      "Abnorml": 190,
+      "Family": 46,
+      "Alloca": 24,
+      "AdjLand": 12
+    }
+  },
+  "sale_anomalies": {
+    "n": 2930,
+    "n_flags": 50,
+    "n_low": 36,
+    "n_high": 14,
+    "model_r2_oof": 0.8855427768056111,
+    "median_abs_error": 0.07039551447478676,
+    "robust_sd": 0.10497270755162887,
+    "non_normal_base": 0.1764505119453925,
+    "non_normal_among_flags": 0.72,
+    "lift": 4.08046421663443,
+    "low_abnormal_share": 0.5277777777777778,
+    "abnormal_base": 0.08054607508532423,
+    "iso_overlap": 0.2,
+    "iso_non_normal": 0.34,
+    "fisher_p": 2.1311441110591053e-17,
+    "top": [
+      {
+        "pid": 902207130,
+        "price": 12789.0,
+        "expected": 62353.17874395356,
+        "z": -15.130596399839781,
+        "area": 832,
+        "neighborhood": "OldTown",
+        "sale_condition": "Abnorml"
+      },
+      {
+        "pid": 910251050,
+        "price": 13100.0,
+        "expected": 58794.95448923235,
+        "z": -14.341958900080405,
+        "area": 733,
+        "neighborhood": "IDOTRR",
+        "sale_condition": "Abnorml"
+      },
+      {
+        "pid": 908154235,
+        "price": 160000.0,
+        "expected": 570681.9379061352,
+        "z": -12.152955628870565,
+        "area": 5642,
+        "neighborhood": "Edwards",
+        "sale_condition": "Partial"
+      },
+      {
+        "pid": 908154195,
+        "price": 183850.0,
+        "expected": 546611.2613872857,
+        "z": -10.418785396517164,
+        "area": 5095,
+        "neighborhood": "Edwards",
+        "sale_condition": "Partial"
+      },
+      {
+        "pid": 908154205,
+        "price": 184750.0,
+        "expected": 521751.72665538156,
+        "z": -9.928854500498561,
+        "area": 4676,
+        "neighborhood": "Edwards",
+        "sale_condition": "Partial"
+      },
+      {
+        "pid": 911102170,
+        "price": 40000.0,
+        "expected": 86858.4759541813,
+        "z": -7.425464097690122,
+        "area": 1317,
+        "neighborhood": "IDOTRR",
+        "sale_condition": "Normal"
+      },
+      {
+        "pid": 533350090,
+        "price": 150000.0,
+        "expected": 323644.99601613596,
+        "z": -7.364603543499017,
+        "area": 2944,
+        "neighborhood": "Veenker",
+        "sale_condition": "Family"
+      },
+      {
+        "pid": 527326040,
+        "price": 82500.0,
+        "expected": 175496.8100778914,
+        "z": -7.229431680216627,
+        "area": 1411,
+        "neighborhood": "NWAmes",
+        "sale_condition": "Family"
+      },
+      {
+        "pid": 902477120,
+        "price": 34900.0,
+        "expected": 68522.31037908354,
+        "z": -6.46589977674355,
+        "area": 720,
+        "neighborhood": "IDOTRR",
+        "sale_condition": "Abnorml"
+      },
+      {
+        "pid": 902205030,
+        "price": 37900.0,
+        "expected": 71799.72233094004,
+        "z": -6.125401125917291,
+        "area": 968,
+        "neighborhood": "OldTown",
+        "sale_condition": "Abnorml"
+      }
+    ]
+  },
+  "fireplace": {
+    "n": 2413,
+    "n_with": 1249,
+    "n_without": 1164,
+    "mean_with": 208671.31865492393,
+    "mean_without": 140046.6030927835,
+    "naive_diff": 68624.71556214042,
+    "naive_pct": 0.49001342443611606,
+    "naive_p": 7.32047710931797e-142,
+    "reg_pct": 0.04455286605169406,
+    "reg_lo": 0.033176030301037995,
+    "reg_hi": 0.05605497802624737,
+    "reg_p": 6.135801705347038e-15,
+    "n_matched": 1143,
+    "matched_share": 0.9151321056845476,
+    "n_controls_used": 399,
+    "match_pct": 0.06279764685057554,
+    "match_lo": 0.044874117695113735,
+    "match_hi": 0.08032127747410378,
+    "match_dollars": 11430.999341610062,
+    "dr_pct": 0.046991697000986044,
+    "dr_lo": 0.03793540263049655,
+    "dr_hi": 0.05612701022709743,
+    "max_smd_before": 1.0374913746123147,
+    "max_smd_after": 0.11627728063237731,
+    "naive_lo": 0.4526241608450226,
+    "naive_hi": 0.5291834009762619
+  }
+}
